@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>content</key>
+    <string>#!/usr/bin/env perl
+use v5.36; 
+
+${0}</string>
+    <key>name</key>
+    <string>Modern Perl Boilerplate</string>
+    <key>scope</key>
+    <string>source.perl</string>
+    <key>tabTrigger</key>
+    <string>perl</string>
+    <key>uuid</key>
+    <string>4E52A772-211A-4819-B428-2E52F6BEE004</string>
+</dict>
+</plist>

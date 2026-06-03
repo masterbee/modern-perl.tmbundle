@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>content</key>
+    <string>try {
+	${1:# do something risky}
+}
+catch (\$${2:e}) {
+	${0:warn "Caught exception: \$e";}
+}</string>
+    <key>name</key>
+    <string>Try / Catch</string>
+    <key>scope</key>
+    <string>source.perl</string>
+    <key>tabTrigger</key>
+    <string>try</string>
+    <key>uuid</key>
+    <string>3E52A772-211A-4819-B428-2E52F6BEE003</string>
+</dict>
+</plist>

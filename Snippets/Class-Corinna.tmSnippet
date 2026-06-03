@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>content</key>
+    <string>use v5.38;
+use experimental 'class';
+
+class ${1:ClassName} ${2::isa(${3:ParentClass})} {
+	field \$${4:name} :param;
+
+	method ${5:method_name} (${6:$args}) {
+		${0:# method body}
+	}
+}</string>
+    <key>name</key>
+    <string>Class (Corinna)</string>
+    <key>scope</key>
+    <string>source.perl</string>
+    <key>tabTrigger</key>
+    <string>class</string>
+    <key>uuid</key>
+    <string>2E52A772-211A-4819-B428-2E52F6BEE002</string>
+</dict>
+</plist>
